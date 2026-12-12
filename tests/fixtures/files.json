@@ -1,0 +1,14 @@
+{
+  "dirs": [{"dirname": "calibration", "modified": 1765400000.0}],
+  "files": [
+    {"filename": "Benchy PLA.gcode", "modified": 1765450000.0, "size": 2345678},
+    {"filename": "two color box.gcode", "modified": 1765460000.0, "size": 5345678}
+  ],
+  "metadata": {
+    "Benchy PLA.gcode": {"estimated_time": 3720, "filament_total": 4120.5, "filament_type": "PLA",
+      "thumbnails": [{"width": 32, "height": 32, "size": 900, "relative_path": ".thumbs/Benchy PLA-32x32.png"},
+                     {"width": 300, "height": 300, "size": 30000, "relative_path": ".thumbs/Benchy PLA-300x300.png"}]},
+    "two color box.gcode": {"estimated_time": 9000, "filament_total": 12000, "filament_type": "PLA;PETG",
+      "thumbnails": [{"width": 300, "height": 300, "size": 30000, "relative_path": ".thumbs/two color box-300x300.png"}]}
+  }
+}

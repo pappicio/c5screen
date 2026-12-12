@@ -1,0 +1,33 @@
+{
+  "webhooks": {"state": "ready", "state_message": "Printer is ready"},
+  "print_stats": {"state": "standby", "filename": "", "print_duration": 0, "message": ""},
+  "virtual_sdcard": {"progress": 0},
+  "toolhead": {"homed_axes": "", "position": [0, 0, 0, 0], "extruder": "extruder"},
+  "gcode_move": {"speed_factor": 1.0, "extrude_factor": 1.0, "homing_origin": [0, 0, 0, 0]},
+  "extruder": {"temperature": 24.1, "target": 0, "power": 0},
+  "extruder1": {"temperature": 24.3, "target": 0, "power": 0},
+  "extruder2": {"temperature": 24.0, "target": 0, "power": 0},
+  "extruder3": {"temperature": 23.9, "target": 0, "power": 0},
+  "heater_bed": {"temperature": 23.5, "target": 0, "power": 0},
+  "heater_generic chamber_heater": {"temperature": 25.0, "target": 0, "power": 0},
+  "fan_generic fanM106": {"speed": 0},
+  "fan_generic chamber_fan": {"speed": 0},
+  "led chamber_led": {"color_data": [[0, 0, 0, 0]]},
+  "creator5_toolchanger": {"active_tool": 0, "busy": false},
+  "AFC_lane lane1": {"map": "T0", "extruder": "extruder", "load": true, "material": "PLA", "color": "#E05A2B"},
+  "AFC_lane lane2": {"map": "T1", "extruder": "extruder1", "load": true, "material": "PETG", "color": "#2B7BE0"},
+  "AFC_lane lane3": {"map": "T2", "extruder": "extruder2", "load": false, "material": "", "color": ""},
+  "AFC_lane lane4": {"map": "T3", "extruder": "extruder3", "load": true, "material": "TPU", "color": "#F2F2F2"},
+  "creator5_dryer": {"connected": true, "in_bootloader": false, "firmware_version": "1.0",
+    "chambers": {
+      "A": {"mode": 0, "state": 0, "drying": false, "humidity": 41, "temperature": 24, "remaining_minutes": 0},
+      "B": {"mode": 0, "state": 2, "drying": true, "humidity": 18, "temperature": 55, "remaining_minutes": 135}}},
+  "creator5_maintenance": {"items": {
+      "xy_lube": {"hours": 120.5, "interval": 500, "due": false},
+      "z_lube": {"hours": 120.5, "interval": 1000, "due": false},
+      "nozzle": {"hours": 402.0, "interval": 400, "due": true},
+      "extruder_clean": {"hours": 120.5, "interval": 2000, "due": false},
+      "air_filter": {"hours": 120.5, "interval": 600, "due": false},
+      "fans_clean": {"hours": 120.5, "interval": 3000, "due": false}}},
+  "gcode_macro C5_BED_DRY": {"remaining": 0}
+}
