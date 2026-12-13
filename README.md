@@ -20,7 +20,12 @@ to `c5screen/c5screen` and `c5screen/VERSION`.
 
 First argument (or `CONFIG_FILE`): an ini file with a `[screen]` section:
 `sleep_sec` (0 = never; sleep turns only the backlight off), `klipper_socket` (default
-`/tmp/uds`), `moonraker_host` (numeric, default `127.0.0.1`), `moonraker_port` (default 7125).
+`/tmp/uds`), `moonraker_host` (numeric, default `127.0.0.1`), `moonraker_port` (default 7125),
+`backend` (`auto`, `socket` or `moonraker`, default `auto`).
+
+**Klipper link.** With `auto`, a local `moonraker_host` (127.x) uses the klippy socket, any other host
+uses the Moonraker websocket only (same as GrumpyScreen): set `moonraker_host` to the SBC's IP and nothing else,
+no `klipper_socket`, no socat. Force it with `backend = moonraker` or `backend = socket`.
 The touch device is `$LVGL_EVDEV_DEV`, else the first `goodix-ts` input device.
 Log: `/tmp/c5screen.log` (512 KB, one rotation).
 
