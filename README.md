@@ -5,7 +5,7 @@ A small touchscreen UI for the FlashForge Creator 5 running
 binary, about 2 MB of memory on the printer. It is a third choice next to GrumpyScreen and
 HelixScreen.
 
-Tabs: Home (temperatures, print status), Files, Control (jog, home, temperatures, fans, light),
+Tabs: Home (temperatures, print status with the thumbnail of the running print), Files (with a History view of past prints), Control (jog, home, temperatures, fans, light),
 Tools (toolchanger and AFC lanes), Dryer, More. The dryer's auto-dehumidify and fan, maintenance
 reminders (`creator5_maintenance`) and bed bake (`C5_BED_DRY`) appear only when the printer
 provides them.

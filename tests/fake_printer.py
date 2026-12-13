@@ -166,6 +166,14 @@ def rpc(method, params, writer=None):
         md = FILES['metadata'].get(params.get('filename'))
         if md is None: raise KeyError('Metadata not available for ' + str(params.get('filename')))
         return dict(md, filename=params.get('filename'))
+    if method == 'server.history.list':
+        jobs = []
+        for i, (fn, st, dur) in enumerate([('Benchy PLA.gcode', 'completed', 3700.0), ('two color box.gcode', 'cancelled', 410.0),
+                                           ('calibration/cube.gcode', 'error', 95.0)]):
+            jobs.append({'job_id': '%06d' % i, 'filename': fn, 'status': st, 'print_duration': dur, 'total_duration': dur + 60,
+                         'start_time': 1765450000.0 + i * 86400, 'end_time': 1765450000.0 + i * 86400 + dur,
+                         'metadata': FILES['metadata'].get(fn, {})})
+        return {'count': len(jobs), 'jobs': jobs[:int(params.get('limit', 50))]}
     if method == 'printer.print.start':
         if FAIL_PRINT: raise KeyError('Fake failure: cannot start ' + str(params.get('filename')))
         push_status({'print_stats': {'state': 'printing', 'filename': params.get('filename'), 'print_duration': 0},
